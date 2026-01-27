@@ -39,7 +39,24 @@ for YEAR in 2012 2017 2022; do
     echo "Relatório de $YEAR concluído."
 done
 
-# 6. Exportar JSON consolidado
-echo "--- Gerando Dashboard Histórico ---"
-python3 export_json.py report_2012.txt report_2017.txt report_2022.txt
+# 6. Processar Senso (2014 e 2024)
+for C_YEAR in 2014 2024; do
+    echo "--- Processando Senso $C_YEAR ---"
+    python3 census_generator.py 10000 $C_YEAR
+    hadoop fs -rm -r -f $OUTPUT_PATH 2>/dev/null
+    hadoop fs -put -f census_data_$C_YEAR.csv /user/cne/census_data_$C_YEAR.csv
+    hadoop jar $HADOOP_STREAMING_JAR \
+        -input /user/cne/census_data_$C_YEAR.csv \
+        -output $OUTPUT_PATH \
+        -mapper "python3 census_mapper.py" \
+        -reducer "python3 census_reducer.py" \
+        -file census_mapper.py \
+        -file census_reducer.py \
+        -cmdenv CENSUS_YEAR=$C_YEAR
+    hadoop fs -cat $OUTPUT_PATH/part-00000 > "report_census_$C_YEAR.txt"
+done
+
+# 7. Exportar JSON consolidado
+echo "--- Gerando Dashboard Histórico e Senso ---"
+python3 export_json.py report_2012.txt report_2017.txt report_2022.txt report_census_2014.txt report_census_2024.txt
 echo "Dashboard pronto! Abra cne_analysis/dashboard/index.html"

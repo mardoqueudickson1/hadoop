@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CNE - Dashboard Eleitoral</title>
+    <title>Centro de Dados de Angola</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
@@ -14,22 +14,30 @@
         <header>
             <div class="logo-section">
                 <div class="badge">ANGOLA HISTÓRICO</div>
-                <h1>CNE <span>Dashboard</span></h1>
-            </div>
-            <div class="year-selector">
-                <button class="year-btn" data-year="2012">2012</button>
-                <button class="year-btn" data-year="2017">2017</button>
-                <button class="year-btn active" data-year="2022">2022</button>
+                <h1>Centro de Dados <span>de Angola</span></h1>
             </div>
             <div class="header-actions">
                 <button id="btn-download" class="btn-primary">Baixar Dados (JSON)</button>
                 <div class="status-badge">
-                    <span class="dot"></span> Apuração em Tempo Real
+                    <span class="dot"></span> Monitorização Ativa
                 </div>
             </div>
         </header>
 
-        <main>
+        <nav class="main-nav">
+            <button class="nav-btn active" data-target="election-dashboard">Eleições</button>
+            <button class="nav-btn" data-target="census-dashboard">Senso (Censo)</button>
+        </nav>
+
+        <main id="election-dashboard" class="dashboard-view active">
+            <div class="view-header">
+                <h3>Resultados Históricos</h3>
+                <div class="year-selector">
+                    <button class="year-btn" data-year="2012">2012</button>
+                    <button class="year-btn" data-year="2017">2017</button>
+                    <button class="year-btn active" data-year="2022">2022</button>
+                </div>
+            </div>
             <section class="hero-stats">
                 <div class="stat-card glass" id="card-registados">
                     <p>Eleitores Registados</p>
@@ -74,8 +82,53 @@
             </div>
         </main>
 
+        <main id="census-dashboard" class="dashboard-view">
+            <div class="view-header">
+                <h3>Dados Demográficos</h3>
+                <div class="year-selector">
+                    <button class="census-year-btn" data-year="2014">2014</button>
+                    <button class="census-year-btn active" data-year="2024">2024</button>
+                </div>
+            </div>
+            <section class="hero-stats">
+                <div class="stat-card glass" id="census-pop">
+                    <p>População Total</p>
+                    <h2 class="value">0</h2>
+                </div>
+                <div class="stat-card glass primary" id="census-alfab">
+                    <p>Taxa de Alfabetização</p>
+                    <h2 class="value">0%</h2>
+                </div>
+                <div class="stat-card glass" id="census-gender">
+                    <p>Distribuição Gênero</p>
+                    <h2 class="value">H: 0% | M: 0%</h2>
+                </div>
+            </section>
+
+            <div class="grid-layout single">
+                <section class="table-section glass">
+                    <h3>Dados Demográficos por Província</h3>
+                    <div class="table-wrapper">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Província</th>
+                                    <th>População</th>
+                                    <th>Alfabetização</th>
+                                    <th>Mulheres (%)</th>
+                                </tr>
+                            </thead>
+                            <tbody id="census-table-body">
+                                <!-- JS Render -->
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+            </div>
+        </main>
+
         <footer>
-            <p>&copy; 2026 Comissão Nacional Eleitoral - Sistema de Monitorização Big Data</p>
+            <p>&copy; 2026 Centro de Dados de Angola - Sistema de Monitorização Big Data</p>
         </footer>
     </div>
     <script src="script.js"></script>

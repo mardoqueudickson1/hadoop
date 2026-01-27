@@ -1,12 +1,10 @@
 :root {
-    --bg-color: #f8fafc;
-    --glass-bg: rgba(255, 255, 255, 0.8);
-    --glass-border: rgba(0, 51, 153, 0.1);
-    --primary: #003399; /* Azul CNE */
-    --secondary: #d4af37; /* Ouro/Amarelo */
-    --text-main: #1e293b;
-    --text-dim: #64748b;
-    --accent: #22c55e;
+    --bg-color: #f1f5f9;
+    --primary: #003399;
+    --secondary: #b8860b;
+    --text-main: #0f172a;
+    --text-dim: #475569;
+    --glass-border: #e2e8f0;
     --card-bg: #ffffff;
 }
 
@@ -22,10 +20,6 @@ body {
     color: var(--text-main);
     line-height: 1.6;
     overflow-x: hidden;
-    /* Gradientes mais sutis */
-    background-image: 
-        radial-gradient(circle at 10% 10%, rgba(0, 51, 153, 0.02) 0%, transparent 30%),
-        radial-gradient(circle at 90% 90%, rgba(212, 175, 55, 0.02) 0%, transparent 30%);
 }
 
 .container {
@@ -42,6 +36,21 @@ header {
     flex-wrap: wrap;
     gap: 1rem;
 }
+
+.dashboard-view {
+    display: none;
+}
+
+.dashboard-view.active {
+    display: block !important;
+    animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
 .year-selector {
     display: flex;
     background: #e2e8f0;
@@ -50,7 +59,16 @@ header {
     gap: 0.2rem;
 }
 
-.year-btn {
+.year-selector.main-nav {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid var(--glass-border);
+    padding-bottom: 1rem;
+}
+
+.year-btn, .census-year-btn {
     border: none;
     background: transparent;
     padding: 0.5rem 1.5rem;
@@ -61,14 +79,32 @@ header {
     transition: all 0.2s ease;
 }
 
-.year-btn.active {
+.year-btn.active, .census-year-btn.active {
     background: white;
     color: var(--primary);
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
 }
 
-.year-btn:hover:not(.active) {
+.year-btn:hover:not(.active), .census-year-btn:hover:not(.active) {
     color: var(--primary);
+}
+
+.nav-btn {
+    background: transparent;
+    border: none;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--text-dim);
+    cursor: pointer;
+    padding: 0.5rem 1rem;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.nav-btn.active {
+    color: var(--primary);
+    border-bottom: 3px solid var(--primary);
 }
 
 .header-actions {
@@ -150,8 +186,14 @@ header {
 .glass {
     background: var(--card-bg);
     border: 1px solid var(--glass-border);
-    border-radius: 20px;
-    box-shadow: 0 10px 30px rgba(0, 51, 153, 0.05);
+    border-radius: 16px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.glass:hover {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    transform: translateY(-2px);
 }
 
 .hero-stats {
@@ -162,18 +204,19 @@ header {
 }
 
 .stat-card {
-    padding: 2rem;
-    transition: all 0.3s ease;
-}
-
-.stat-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 15px 40px rgba(0, 51, 153, 0.1);
+    padding: 2.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 200px; /* Altura fixa para garantir igualdade */
 }
 
 .stat-card.primary {
-    background: linear-gradient(135deg, var(--primary), #0044cc);
+    background: var(--primary);
     color: white;
+    border-color: var(--primary);
 }
 
 .stat-card.primary p {
@@ -196,7 +239,15 @@ header {
 .grid-layout {
     display: grid;
     grid-template-columns: 1fr 2fr;
-    gap: 1.5rem;
+    gap: 2rem;
+}
+
+.grid-layout.single {
+    grid-template-columns: 1fr;
+}
+
+.grid-layout.single .table-section {
+    width: 100%;
 }
 
 .ranking-section, .table-section {

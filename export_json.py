@@ -6,6 +6,42 @@ def parse_report(file_path):
     with open(file_path, 'r') as f:
         content = f.read()
 
+    # Detectar se é relatório de Eleições ou Senso
+    if "CENSO GERAL DA POPULAÇÃO" in content:
+        return parse_census(content)
+    else:
+        return parse_election(content)
+
+def parse_census(content):
+    data = {"nacional": {}, "provincias": []}
+    
+    # Nacional
+    pop_match = re.search(r"POPULAÇÃO TOTAL:\s+([\d,]+)", content)
+    alf_match = re.search(r"TAXA ALFABETIZAÇÃO:\s+([\d.]+)%", content)
+    gen_match = re.search(r"Homens:\s+([\d.]+)%\s+\|\s+Mulheres:\s+([\d.]+)%", content)
+    
+    if pop_match: data["nacional"]["populacao"] = int(pop_match.group(1).replace(',', ''))
+    if alf_match: data["nacional"]["alfabetizacao"] = float(alf_match.group(1))
+    if gen_match:
+        data["nacional"]["homens_perc"] = float(gen_match.group(1))
+        data["nacional"]["mulheres_perc"] = float(gen_match.group(2))
+
+    # Províncias
+    prov_match = re.search(r"PROVÍNCIA.*?MULHERES \(%\).*?\n-+\s*\n(.*?)\n\s*=", content, re.DOTALL)
+    if prov_match:
+        lines = prov_match.group(1).strip().split('\n')
+        for line in lines:
+            parts = [p.strip() for p in line.split('|')]
+            if len(parts) >= 4:
+                data["provincias"].append({
+                    "nome": parts[0],
+                    "populacao": int(parts[1].replace(',', '')),
+                    "alfabetizacao": float(parts[2].replace('%', '')),
+                    "mulheres_perc": float(parts[3].replace('%', ''))
+                })
+    return data
+
+def parse_election(content):
     data = {
         "nacional": {},
         "provincias": [],
@@ -64,12 +100,17 @@ if __name__ == "__main__":
     
     for file_path in files:
         try:
-            # Extrair ano do nome do arquivo (ex: report_2012.txt)
+            # Extrair ano ou tipo do nome do arquivo
             year_match = re.search(r"(\d{4})", file_path)
-            year = year_match.group(1) if year_match else "2022"
+            year = year_match.group(1) if year_match else "2024"
             
-            consolidated_data[year] = parse_report(file_path)
-            print(f"Processado relatório de {year}")
+            if "census" in file_path:
+                key = f"census_{year}"
+            else:
+                key = year
+            
+            consolidated_data[key] = parse_report(file_path)
+            print(f"Processado relatório de {key}")
         except Exception as e:
             print(f"Erro ao processar {file_path}: {e}")
     

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CNE - Dashboard Eleitoral</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo-section">
+                <div class="badge">ANGOLA HISTÓRICO</div>
+                <h1>CNE <span>Dashboard</span></h1>
+            </div>
+            <div class="year-selector">
+                <button class="year-btn" data-year="2012">2012</button>
+                <button class="year-btn" data-year="2017">2017</button>
+                <button class="year-btn active" data-year="2022">2022</button>
+            </div>
+            <div class="header-actions">
+                <button id="btn-download" class="btn-primary">Baixar Dados (JSON)</button>
+                <div class="status-badge">
+                    <span class="dot"></span> Apuração em Tempo Real
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <section class="hero-stats">
+                <div class="stat-card glass" id="card-registados">
+                    <p>Eleitores Registados</p>
+                    <h2 class="value">0</h2>
+                </div>
+                <div class="stat-card glass primary" id="card-votos">
+                    <p>Total de Votos</p>
+                    <h2 class="value">0</h2>
+                </div>
+                <div class="stat-card glass" id="card-abstencao">
+                    <p>Taxa de Abstenção</p>
+                    <h2 class="value">0%</h2>
+                </div>
+            </section>
+
+            <div class="grid-layout">
+                <section class="ranking-section glass">
+                    <h3>Ranking Nacional</h3>
+                    <div id="ranking-list" class="ranking-list">
+                        <!-- JS Render -->
+                    </div>
+                </section>
+
+                <section class="table-section glass">
+                    <h3>Resultados por Província</h3>
+                    <div class="table-wrapper">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Província</th>
+                                    <th>Vencedor</th>
+                                    <th>Votos</th>
+                                    <th>Abstenção</th>
+                                </tr>
+                            </thead>
+                            <tbody id="prov-table-body">
+                                <!-- JS Render -->
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Comissão Nacional Eleitoral - Sistema de Monitorização Big Data</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+================================================================================	
+             COMISSÃO NACIONAL ELEITORAL - RELATÓRIO DE APURAÇÃO	
+================================================================================	
+	
+PROVÍNCIA            | VENCEDOR     | VOTOS      | ABSTENÇÃO 	
+------------------------------------------------------------	
+Bengo                | MPLA         | 180,292    |  55.19%	
+Benguela             | MPLA         | 172,922    |  55.13%	
+Bié                  | MPLA         | 183,096    |  55.03%	
+Cabinda              | UNITA        | 237,228    |  55.19%	
+Cuando Cubango       | MPLA         | 179,457    |  55.28%	
+Cuanza Norte         | MPLA         | 186,099    |  55.06%	
+Cuanza Sul           | MPLA         | 179,962    |  55.28%	
+Cunene               | MPLA         | 174,517    |  55.26%	
+Huambo               | MPLA         | 176,272    |  55.23%	
+Huíla                | MPLA         | 172,711    |  55.33%	
+Luanda               | UNITA        | 223,331    |  55.25%	
+Lunda Norte          | MPLA         | 175,976    |  55.33%	
+Lunda Sul            | MPLA         | 178,186    |  55.21%	
+Malanje              | MPLA         | 178,628    |  55.17%	
+Moxico               | MPLA         | 172,559    |  55.27%	
+Namibe               | MPLA         | 169,189    |  55.27%	
+Uíge                 | MPLA         | 175,947    |  55.08%	
+Zaire                | UNITA        | 171,629    |  55.26%	
+	
+================================================================================	
+                          CONSOLIDAÇÃO NACIONAL	
+================================================================================	
+	
+TOTAL DE ELEITORES REGISTADOS: 14,313,416	
+TOTAL DE VOTOS DEPOSITADOS:    6,410,637	
+TAXA DE ABSTENÇÃO NACIONAL:    55.21%	
+	
+RANKING NACIONAL DE PARTIDOS:	
+  - MPLA        :    2,983,610 votos ( 46.54%)	
+  - UNITA       :    2,911,684 votos ( 45.42%)	
+  - CASA_CE     :      130,017 votos (  2.03%)	
+  - FNLA        :       69,046 votos (  1.08%)	
+  - PRS         :       66,601 votos (  1.04%)	
+  - PHA         :       57,600 votos (  0.90%)	
+	
+================================================================================	
+             APURAÇÃO CONCLUÍDA - SISTEMA DE MONITORIZAÇÃO CNE	
+================================================================================	

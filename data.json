@@ -1,0 +1,449 @@
+{
+    "2012": {
+        "nacional": {
+            "registados": 9898899,
+            "votos": 6238466,
+            "abstencao": 36.98
+        },
+        "provincias": [
+            {
+                "nome": "Bengo",
+                "vencedor": "MPLA",
+                "votos": 242253,
+                "abstencao": 36.93
+            },
+            {
+                "nome": "Benguela",
+                "vencedor": "MPLA",
+                "votos": 234970,
+                "abstencao": 36.9
+            },
+            {
+                "nome": "Bié",
+                "vencedor": "MPLA",
+                "votos": 248935,
+                "abstencao": 36.93
+            },
+            {
+                "nome": "Cabinda",
+                "vencedor": "MPLA",
+                "votos": 254857,
+                "abstencao": 37.0
+            },
+            {
+                "nome": "Cuando Cubango",
+                "vencedor": "MPLA",
+                "votos": 244078,
+                "abstencao": 37.07
+            },
+            {
+                "nome": "Cuanza Norte",
+                "vencedor": "MPLA",
+                "votos": 256480,
+                "abstencao": 37.02
+            },
+            {
+                "nome": "Cuanza Sul",
+                "vencedor": "MPLA",
+                "votos": 245237,
+                "abstencao": 36.99
+            },
+            {
+                "nome": "Cunene",
+                "vencedor": "MPLA",
+                "votos": 236691,
+                "abstencao": 36.94
+            },
+            {
+                "nome": "Huambo",
+                "vencedor": "MPLA",
+                "votos": 246831,
+                "abstencao": 36.92
+            },
+            {
+                "nome": "Huíla",
+                "vencedor": "MPLA",
+                "votos": 236420,
+                "abstencao": 37.03
+            },
+            {
+                "nome": "Luanda",
+                "vencedor": "MPLA",
+                "votos": 241585,
+                "abstencao": 36.8
+            },
+            {
+                "nome": "Lunda Norte",
+                "vencedor": "MPLA",
+                "votos": 229706,
+                "abstencao": 37.08
+            },
+            {
+                "nome": "Lunda Sul",
+                "vencedor": "MPLA",
+                "votos": 236734,
+                "abstencao": 36.9
+            },
+            {
+                "nome": "Malanje",
+                "vencedor": "MPLA",
+                "votos": 242262,
+                "abstencao": 37.11
+            },
+            {
+                "nome": "Moxico",
+                "vencedor": "MPLA",
+                "votos": 224492,
+                "abstencao": 37.07
+            },
+            {
+                "nome": "Namibe",
+                "vencedor": "MPLA",
+                "votos": 243909,
+                "abstencao": 36.95
+            },
+            {
+                "nome": "Uíge",
+                "vencedor": "MPLA",
+                "votos": 237716,
+                "abstencao": 36.98
+            },
+            {
+                "nome": "Zaire",
+                "vencedor": "MPLA",
+                "votos": 242135,
+                "abstencao": 36.99
+            }
+        ],
+        "ranking": [
+            {
+                "partido": "MPLA",
+                "votos": 4345291,
+                "percentagem": 69.65
+            },
+            {
+                "partido": "UNITA",
+                "votos": 1121441,
+                "percentagem": 17.98
+            },
+            {
+                "partido": "CASA_CE",
+                "votos": 354531,
+                "percentagem": 5.68
+            },
+            {
+                "partido": "PRS",
+                "votos": 94070,
+                "percentagem": 1.51
+            },
+            {
+                "partido": "PHA",
+                "votos": 80801,
+                "percentagem": 1.3
+            },
+            {
+                "partido": "FNLA",
+                "votos": 59659,
+                "percentagem": 0.96
+            }
+        ]
+    },
+    "2017": {
+        "nacional": {
+            "registados": 9366648,
+            "votos": 7146508,
+            "abstencao": 23.7
+        },
+        "provincias": [
+            {
+                "nome": "Bengo",
+                "vencedor": "MPLA",
+                "votos": 225273,
+                "abstencao": 23.69
+            },
+            {
+                "nome": "Benguela",
+                "vencedor": "MPLA",
+                "votos": 231602,
+                "abstencao": 23.87
+            },
+            {
+                "nome": "Bié",
+                "vencedor": "MPLA",
+                "votos": 230996,
+                "abstencao": 23.78
+            },
+            {
+                "nome": "Cabinda",
+                "vencedor": "MPLA",
+                "votos": 239317,
+                "abstencao": 23.5
+            },
+            {
+                "nome": "Cuando Cubango",
+                "vencedor": "MPLA",
+                "votos": 236422,
+                "abstencao": 23.75
+            },
+            {
+                "nome": "Cuanza Norte",
+                "vencedor": "MPLA",
+                "votos": 230884,
+                "abstencao": 23.57
+            },
+            {
+                "nome": "Cuanza Sul",
+                "vencedor": "MPLA",
+                "votos": 249215,
+                "abstencao": 23.59
+            },
+            {
+                "nome": "Cunene",
+                "vencedor": "MPLA",
+                "votos": 249134,
+                "abstencao": 23.52
+            },
+            {
+                "nome": "Huambo",
+                "vencedor": "MPLA",
+                "votos": 230236,
+                "abstencao": 23.69
+            },
+            {
+                "nome": "Huíla",
+                "vencedor": "MPLA",
+                "votos": 221371,
+                "abstencao": 23.83
+            },
+            {
+                "nome": "Luanda",
+                "vencedor": "MPLA",
+                "votos": 238209,
+                "abstencao": 23.6
+            },
+            {
+                "nome": "Lunda Norte",
+                "vencedor": "MPLA",
+                "votos": 248565,
+                "abstencao": 24.07
+            },
+            {
+                "nome": "Lunda Sul",
+                "vencedor": "MPLA",
+                "votos": 238050,
+                "abstencao": 23.54
+            },
+            {
+                "nome": "Malanje",
+                "vencedor": "MPLA",
+                "votos": 228664,
+                "abstencao": 23.53
+            },
+            {
+                "nome": "Moxico",
+                "vencedor": "MPLA",
+                "votos": 234617,
+                "abstencao": 23.81
+            },
+            {
+                "nome": "Namibe",
+                "vencedor": "MPLA",
+                "votos": 229203,
+                "abstencao": 23.86
+            },
+            {
+                "nome": "Uíge",
+                "vencedor": "MPLA",
+                "votos": 228546,
+                "abstencao": 23.82
+            },
+            {
+                "nome": "Zaire",
+                "vencedor": "MPLA",
+                "votos": 238984,
+                "abstencao": 23.64
+            }
+        ],
+        "ranking": [
+            {
+                "partido": "MPLA",
+                "votos": 4229288,
+                "percentagem": 59.18
+            },
+            {
+                "partido": "UNITA",
+                "votos": 1842243,
+                "percentagem": 25.78
+            },
+            {
+                "partido": "CASA_CE",
+                "votos": 646916,
+                "percentagem": 9.05
+            },
+            {
+                "partido": "PRS",
+                "votos": 85268,
+                "percentagem": 1.19
+            },
+            {
+                "partido": "PHA",
+                "votos": 81132,
+                "percentagem": 1.14
+            },
+            {
+                "partido": "FNLA",
+                "votos": 54133,
+                "percentagem": 0.76
+            }
+        ]
+    },
+    "2022": {
+        "nacional": {
+            "registados": 14313416,
+            "votos": 6410637,
+            "abstencao": 55.21
+        },
+        "provincias": [
+            {
+                "nome": "Bengo",
+                "vencedor": "MPLA",
+                "votos": 180292,
+                "abstencao": 55.19
+            },
+            {
+                "nome": "Benguela",
+                "vencedor": "MPLA",
+                "votos": 172922,
+                "abstencao": 55.13
+            },
+            {
+                "nome": "Bié",
+                "vencedor": "MPLA",
+                "votos": 183096,
+                "abstencao": 55.03
+            },
+            {
+                "nome": "Cabinda",
+                "vencedor": "UNITA",
+                "votos": 237228,
+                "abstencao": 55.19
+            },
+            {
+                "nome": "Cuando Cubango",
+                "vencedor": "MPLA",
+                "votos": 179457,
+                "abstencao": 55.28
+            },
+            {
+                "nome": "Cuanza Norte",
+                "vencedor": "MPLA",
+                "votos": 186099,
+                "abstencao": 55.06
+            },
+            {
+                "nome": "Cuanza Sul",
+                "vencedor": "MPLA",
+                "votos": 179962,
+                "abstencao": 55.28
+            },
+            {
+                "nome": "Cunene",
+                "vencedor": "MPLA",
+                "votos": 174517,
+                "abstencao": 55.26
+            },
+            {
+                "nome": "Huambo",
+                "vencedor": "MPLA",
+                "votos": 176272,
+                "abstencao": 55.23
+            },
+            {
+                "nome": "Huíla",
+                "vencedor": "MPLA",
+                "votos": 172711,
+                "abstencao": 55.33
+            },
+            {
+                "nome": "Luanda",
+                "vencedor": "UNITA",
+                "votos": 223331,
+                "abstencao": 55.25
+            },
+            {
+                "nome": "Lunda Norte",
+                "vencedor": "MPLA",
+                "votos": 175976,
+                "abstencao": 55.33
+            },
+            {
+                "nome": "Lunda Sul",
+                "vencedor": "MPLA",
+                "votos": 178186,
+                "abstencao": 55.21
+            },
+            {
+                "nome": "Malanje",
+                "vencedor": "MPLA",
+                "votos": 178628,
+                "abstencao": 55.17
+            },
+            {
+                "nome": "Moxico",
+                "vencedor": "MPLA",
+                "votos": 172559,
+                "abstencao": 55.27
+            },
+            {
+                "nome": "Namibe",
+                "vencedor": "MPLA",
+                "votos": 169189,
+                "abstencao": 55.27
+            },
+            {
+                "nome": "Uíge",
+                "vencedor": "MPLA",
+                "votos": 175947,
+                "abstencao": 55.08
+            },
+            {
+                "nome": "Zaire",
+                "vencedor": "UNITA",
+                "votos": 171629,
+                "abstencao": 55.26
+            }
+        ],
+        "ranking": [
+            {
+                "partido": "MPLA",
+                "votos": 2983610,
+                "percentagem": 46.54
+            },
+            {
+                "partido": "UNITA",
+                "votos": 2911684,
+                "percentagem": 45.42
+            },
+            {
+                "partido": "CASA_CE",
+                "votos": 130017,
+                "percentagem": 2.03
+            },
+            {
+                "partido": "FNLA",
+                "votos": 69046,
+                "percentagem": 1.08
+            },
+            {
+                "partido": "PRS",
+                "votos": 66601,
+                "percentagem": 1.04
+            },
+            {
+                "partido": "PHA",
+                "votos": 57600,
+                "percentagem": 0.9
+            }
+        ]
+    }
+}

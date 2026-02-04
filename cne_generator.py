@@ -4,7 +4,6 @@ import random
 import sys
 import os
 
-# Configurações da CNE (Exemplo Angola)
 PROVINCIAS = [
     'Luanda', 'Bengo', 'Benguela', 'Bié', 'Cabinda', 'Cuando Cubango', 
     'Cuanza Norte', 'Cuanza Sul', 'Cunene', 'Huambo', 'Huíla', 'Lunda Norte', 
@@ -15,7 +14,6 @@ PARTIDOS = ['MPLA', 'UNITA', 'CASA_CE', 'PRS', 'FNLA', 'PHA']
 
 def generate_cne_data(num_records, year):
     filename = f'cne_data_{year}.csv'
-    # Criar diretório se não existir
     os.makedirs(os.path.dirname(os.path.abspath(filename)) if os.path.dirname(filename) else '.', exist_ok=True)
     
     with open(filename, 'w', newline='') as csvfile:
@@ -28,10 +26,8 @@ def generate_cne_data(num_records, year):
             municipio = f"Municipio_{random.randint(1, 10)}"
             assembleia_id = f"ASS_{year}_{i:06d}"
             
-            # Número de eleitores na assembleia (mais realista: 300 a 800)
             registados = random.randint(300, 800)
             
-            # Pesos REAIS por ano
             if year == 2012:
                 pesos_base = {'MPLA': 0.7184, 'UNITA': 0.1866, 'CASA_CE': 0.0600, 'PRS': 0.0170, 'FNLA': 0.0113, 'PHA': 0.0001}
                 afluencia_base = 0.6276 # 37.24% abstenção
@@ -49,13 +45,11 @@ def generate_cne_data(num_records, year):
                 elif provincia == 'Zaire':
                     pesos_base = {'MPLA': 0.36, 'UNITA': 0.52, 'PRS': 0.03, 'FNLA': 0.06, 'PHA': 0.01, 'CASA_CE': 0.02}
             
-            # Simular afluência
             votantes = int(registados * afluencia_base * random.uniform(0.9, 1.1))
             
             votos_disponiveis = votantes
             votos_partidos = {}
             
-            # Reservar ~2.8% para brancos e nulos
             votos_para_partidos = int(votos_disponiveis * 0.972)
             
             votos_acumulados = 0

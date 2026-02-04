@@ -1,684 +1,684 @@
 {
     "2012": {
         "nacional": {
-            "registados": 9917826,
-            "votos": 6253239,
-            "abstencao": 36.95
+            "registados": 9893574,
+            "votos": 6234450,
+            "abstencao": 36.98
         },
         "provincias": [
             {
                 "nome": "Bengo",
                 "vencedor": "MPLA",
-                "votos": 250711,
-                "abstencao": 37.0
+                "votos": 232590,
+                "abstencao": 36.98
             },
             {
                 "nome": "Benguela",
                 "vencedor": "MPLA",
-                "votos": 237034,
-                "abstencao": 36.93
+                "votos": 241980,
+                "abstencao": 36.97
             },
             {
                 "nome": "Bié",
                 "vencedor": "MPLA",
-                "votos": 233659,
-                "abstencao": 37.04
+                "votos": 223392,
+                "abstencao": 36.89
             },
             {
                 "nome": "Cabinda",
                 "vencedor": "MPLA",
-                "votos": 243735,
-                "abstencao": 37.17
+                "votos": 254950,
+                "abstencao": 36.89
             },
             {
                 "nome": "Cuando Cubango",
                 "vencedor": "MPLA",
-                "votos": 230135,
-                "abstencao": 37.02
+                "votos": 242311,
+                "abstencao": 37.04
             },
             {
                 "nome": "Cuanza Norte",
                 "vencedor": "MPLA",
-                "votos": 238812,
-                "abstencao": 36.85
+                "votos": 247095,
+                "abstencao": 37.12
             },
             {
                 "nome": "Cuanza Sul",
                 "vencedor": "MPLA",
-                "votos": 229896,
-                "abstencao": 36.97
+                "votos": 233403,
+                "abstencao": 36.94
             },
             {
                 "nome": "Cunene",
                 "vencedor": "MPLA",
-                "votos": 250946,
-                "abstencao": 36.87
+                "votos": 244530,
+                "abstencao": 37.15
             },
             {
                 "nome": "Huambo",
                 "vencedor": "MPLA",
-                "votos": 244023,
-                "abstencao": 37.02
+                "votos": 238596,
+                "abstencao": 37.27
             },
             {
                 "nome": "Huíla",
                 "vencedor": "MPLA",
-                "votos": 251120,
-                "abstencao": 36.98
+                "votos": 236141,
+                "abstencao": 36.97
             },
             {
                 "nome": "Luanda",
                 "vencedor": "MPLA",
-                "votos": 238814,
-                "abstencao": 36.7
+                "votos": 240769,
+                "abstencao": 36.98
             },
             {
                 "nome": "Lunda Norte",
                 "vencedor": "MPLA",
-                "votos": 232841,
-                "abstencao": 36.86
+                "votos": 238690,
+                "abstencao": 37.04
             },
             {
                 "nome": "Lunda Sul",
                 "vencedor": "MPLA",
-                "votos": 250225,
-                "abstencao": 36.86
+                "votos": 243501,
+                "abstencao": 36.84
             },
             {
                 "nome": "Malanje",
                 "vencedor": "MPLA",
-                "votos": 244995,
-                "abstencao": 36.72
+                "votos": 255412,
+                "abstencao": 37.03
             },
             {
                 "nome": "Moxico",
                 "vencedor": "MPLA",
-                "votos": 241317,
-                "abstencao": 36.84
+                "votos": 243196,
+                "abstencao": 36.8
             },
             {
                 "nome": "Namibe",
                 "vencedor": "MPLA",
-                "votos": 242457,
-                "abstencao": 37.22
+                "votos": 245632,
+                "abstencao": 36.88
             },
             {
                 "nome": "Uíge",
                 "vencedor": "MPLA",
-                "votos": 249781,
-                "abstencao": 37.15
+                "votos": 244643,
+                "abstencao": 36.93
             },
             {
                 "nome": "Zaire",
                 "vencedor": "MPLA",
-                "votos": 244100,
-                "abstencao": 36.88
+                "votos": 234446,
+                "abstencao": 37.01
             }
         ],
         "ranking": [
             {
                 "partido": "MPLA",
-                "votos": 4354601,
-                "percentagem": 69.64
+                "votos": 4341277,
+                "percentagem": 69.63
             },
             {
                 "partido": "UNITA",
-                "votos": 1124500,
+                "votos": 1121124,
                 "percentagem": 17.98
             },
             {
                 "partido": "CASA_CE",
-                "votos": 355532,
+                "votos": 354470,
                 "percentagem": 5.69
             },
             {
                 "partido": "PRS",
-                "votos": 94270,
+                "votos": 94000,
                 "percentagem": 1.51
             },
             {
                 "partido": "PHA",
-                "votos": 81431,
-                "percentagem": 1.3
+                "votos": 81389,
+                "percentagem": 1.31
             },
             {
                 "partido": "FNLA",
-                "votos": 59866,
+                "votos": 59631,
                 "percentagem": 0.96
             }
         ]
     },
     "2017": {
         "nacional": {
-            "registados": 9342668,
-            "votos": 7132025,
-            "abstencao": 23.66
+            "registados": 9375503,
+            "votos": 7154589,
+            "abstencao": 23.69
         },
         "provincias": [
             {
                 "nome": "Bengo",
                 "vencedor": "MPLA",
-                "votos": 241092,
-                "abstencao": 23.5
+                "votos": 243493,
+                "abstencao": 23.62
             },
             {
                 "nome": "Benguela",
                 "vencedor": "MPLA",
-                "votos": 233928,
-                "abstencao": 23.74
+                "votos": 240971,
+                "abstencao": 23.8
             },
             {
                 "nome": "Bié",
                 "vencedor": "MPLA",
-                "votos": 241706,
-                "abstencao": 23.78
+                "votos": 238699,
+                "abstencao": 23.62
             },
             {
                 "nome": "Cabinda",
                 "vencedor": "MPLA",
-                "votos": 232069,
-                "abstencao": 23.54
+                "votos": 225060,
+                "abstencao": 23.55
             },
             {
                 "nome": "Cuando Cubango",
                 "vencedor": "MPLA",
-                "votos": 225973,
-                "abstencao": 23.64
+                "votos": 230971,
+                "abstencao": 23.53
             },
             {
                 "nome": "Cuanza Norte",
                 "vencedor": "MPLA",
-                "votos": 231099,
-                "abstencao": 23.53
+                "votos": 250612,
+                "abstencao": 23.7
             },
             {
                 "nome": "Cuanza Sul",
                 "vencedor": "MPLA",
-                "votos": 231951,
-                "abstencao": 24.05
+                "votos": 247072,
+                "abstencao": 23.83
             },
             {
                 "nome": "Cunene",
                 "vencedor": "MPLA",
-                "votos": 237126,
-                "abstencao": 23.6
+                "votos": 237676,
+                "abstencao": 23.65
             },
             {
                 "nome": "Huambo",
                 "vencedor": "MPLA",
-                "votos": 240939,
-                "abstencao": 23.74
+                "votos": 235325,
+                "abstencao": 23.57
             },
             {
                 "nome": "Huíla",
                 "vencedor": "MPLA",
-                "votos": 232028,
-                "abstencao": 23.53
+                "votos": 223074,
+                "abstencao": 23.7
             },
             {
                 "nome": "Luanda",
                 "vencedor": "MPLA",
-                "votos": 237239,
-                "abstencao": 23.53
+                "votos": 233731,
+                "abstencao": 23.73
             },
             {
                 "nome": "Lunda Norte",
                 "vencedor": "MPLA",
-                "votos": 236016,
-                "abstencao": 23.8
+                "votos": 234653,
+                "abstencao": 23.47
             },
             {
                 "nome": "Lunda Sul",
                 "vencedor": "MPLA",
-                "votos": 230770,
-                "abstencao": 23.35
+                "votos": 238417,
+                "abstencao": 23.6
             },
             {
                 "nome": "Malanje",
                 "vencedor": "MPLA",
-                "votos": 237299,
+                "votos": 240264,
                 "abstencao": 23.55
             },
             {
                 "nome": "Moxico",
                 "vencedor": "MPLA",
-                "votos": 227785,
-                "abstencao": 23.77
+                "votos": 224453,
+                "abstencao": 23.8
             },
             {
                 "nome": "Namibe",
                 "vencedor": "MPLA",
-                "votos": 225727,
-                "abstencao": 23.76
+                "votos": 233582,
+                "abstencao": 24.03
             },
             {
                 "nome": "Uíge",
                 "vencedor": "MPLA",
-                "votos": 238271,
-                "abstencao": 23.94
+                "votos": 229720,
+                "abstencao": 23.87
             },
             {
                 "nome": "Zaire",
                 "vencedor": "MPLA",
-                "votos": 239843,
-                "abstencao": 23.58
+                "votos": 226625,
+                "abstencao": 23.77
             }
         ],
         "ranking": [
             {
                 "partido": "MPLA",
-                "votos": 4220861,
+                "votos": 4234398,
                 "percentagem": 59.18
             },
             {
                 "partido": "UNITA",
-                "votos": 1838692,
+                "votos": 1844699,
                 "percentagem": 25.78
             },
             {
                 "partido": "CASA_CE",
-                "votos": 645336,
+                "votos": 647341,
                 "percentagem": 9.05
             },
             {
                 "partido": "PRS",
-                "votos": 85137,
+                "votos": 85302,
                 "percentagem": 1.19
             },
             {
                 "partido": "PHA",
-                "votos": 80903,
+                "votos": 80947,
                 "percentagem": 1.13
             },
             {
                 "partido": "FNLA",
-                "votos": 53986,
+                "votos": 54176,
                 "percentagem": 0.76
             }
         ]
     },
     "2022": {
         "nacional": {
-            "registados": 14278318,
-            "votos": 6398110,
-            "abstencao": 55.19
+            "registados": 14302456,
+            "votos": 6409865,
+            "abstencao": 55.18
         },
         "provincias": [
             {
                 "nome": "Bengo",
                 "vencedor": "MPLA",
-                "votos": 178735,
-                "abstencao": 55.12
+                "votos": 179530,
+                "abstencao": 55.14
             },
             {
                 "nome": "Benguela",
                 "vencedor": "MPLA",
-                "votos": 178218,
-                "abstencao": 55.15
+                "votos": 176940,
+                "abstencao": 55.22
             },
             {
                 "nome": "Bié",
                 "vencedor": "MPLA",
-                "votos": 176180,
-                "abstencao": 55.19
+                "votos": 176189,
+                "abstencao": 55.21
             },
             {
                 "nome": "Cabinda",
                 "vencedor": "UNITA",
-                "votos": 235675,
-                "abstencao": 55.07
+                "votos": 235626,
+                "abstencao": 55.06
             },
             {
                 "nome": "Cuando Cubango",
                 "vencedor": "MPLA",
-                "votos": 172477,
-                "abstencao": 55.22
+                "votos": 174045,
+                "abstencao": 55.11
             },
             {
                 "nome": "Cuanza Norte",
                 "vencedor": "MPLA",
-                "votos": 173915,
-                "abstencao": 55.21
+                "votos": 182504,
+                "abstencao": 55.36
             },
             {
                 "nome": "Cuanza Sul",
                 "vencedor": "MPLA",
-                "votos": 179559,
-                "abstencao": 55.22
+                "votos": 181638,
+                "abstencao": 55.01
             },
             {
                 "nome": "Cunene",
                 "vencedor": "MPLA",
-                "votos": 172684,
-                "abstencao": 55.23
+                "votos": 174356,
+                "abstencao": 55.24
             },
             {
                 "nome": "Huambo",
                 "vencedor": "MPLA",
-                "votos": 170943,
-                "abstencao": 55.29
+                "votos": 176006,
+                "abstencao": 55.21
             },
             {
                 "nome": "Huíla",
                 "vencedor": "MPLA",
-                "votos": 185220,
-                "abstencao": 55.23
+                "votos": 178360,
+                "abstencao": 55.11
             },
             {
                 "nome": "Luanda",
                 "vencedor": "UNITA",
-                "votos": 214073,
-                "abstencao": 55.12
+                "votos": 219378,
+                "abstencao": 55.29
             },
             {
                 "nome": "Lunda Norte",
                 "vencedor": "MPLA",
-                "votos": 181082,
-                "abstencao": 55.08
+                "votos": 179719,
+                "abstencao": 55.2
             },
             {
                 "nome": "Lunda Sul",
                 "vencedor": "MPLA",
-                "votos": 182998,
-                "abstencao": 55.23
+                "votos": 172408,
+                "abstencao": 55.13
             },
             {
                 "nome": "Malanje",
                 "vencedor": "MPLA",
-                "votos": 178267,
-                "abstencao": 55.28
+                "votos": 177484,
+                "abstencao": 55.2
             },
             {
                 "nome": "Moxico",
                 "vencedor": "MPLA",
-                "votos": 171603,
-                "abstencao": 55.11
+                "votos": 175947,
+                "abstencao": 55.17
             },
             {
                 "nome": "Namibe",
                 "vencedor": "MPLA",
-                "votos": 175851,
-                "abstencao": 55.25
+                "votos": 175777,
+                "abstencao": 55.15
             },
             {
                 "nome": "Uíge",
                 "vencedor": "MPLA",
-                "votos": 174470,
-                "abstencao": 55.19
+                "votos": 176409,
+                "abstencao": 55.26
             },
             {
                 "nome": "Zaire",
                 "vencedor": "UNITA",
-                "votos": 177690,
-                "abstencao": 55.24
+                "votos": 174983,
+                "abstencao": 55.22
             }
         ],
         "ranking": [
             {
                 "partido": "MPLA",
-                "votos": 2977973,
-                "percentagem": 46.54
+                "votos": 2984171,
+                "percentagem": 46.56
             },
             {
                 "partido": "UNITA",
-                "votos": 2904775,
-                "percentagem": 45.4
+                "votos": 2909701,
+                "percentagem": 45.39
             },
             {
                 "partido": "CASA_CE",
-                "votos": 130407,
-                "percentagem": 2.04
+                "votos": 130420,
+                "percentagem": 2.03
             },
             {
                 "partido": "FNLA",
-                "votos": 69364,
+                "votos": 69283,
                 "percentagem": 1.08
             },
             {
                 "partido": "PRS",
-                "votos": 66569,
+                "votos": 66625,
                 "percentagem": 1.04
             },
             {
                 "partido": "PHA",
-                "votos": 57245,
-                "percentagem": 0.89
+                "votos": 57559,
+                "percentagem": 0.9
             }
         ]
     },
     "census_2014": {
         "nacional": {
-            "populacao": 24772272,
-            "alfabetizacao": 64.75,
+            "populacao": 24806491,
+            "alfabetizacao": 64.69,
             "homens_perc": 49.0,
             "mulheres_perc": 51.0
         },
         "provincias": [
             {
                 "nome": "Bengo",
-                "populacao": 340752,
+                "populacao": 376060,
                 "alfabetizacao": 59.89,
-                "mulheres_perc": 50.91
+                "mulheres_perc": 50.93
             },
             {
                 "nome": "Benguela",
-                "populacao": 2055542,
-                "alfabetizacao": 65.14,
-                "mulheres_perc": 50.98
+                "populacao": 1954672,
+                "alfabetizacao": 64.81,
+                "mulheres_perc": 50.99
             },
             {
                 "nome": "Bié",
-                "populacao": 1328910,
-                "alfabetizacao": 54.95,
+                "populacao": 1293788,
+                "alfabetizacao": 54.93,
                 "mulheres_perc": 50.98
             },
             {
                 "nome": "Cabinda",
-                "populacao": 682317,
-                "alfabetizacao": 77.94,
-                "mulheres_perc": 50.96
+                "populacao": 691029,
+                "alfabetizacao": 77.96,
+                "mulheres_perc": 50.97
             },
             {
                 "nome": "Cuando Cubango",
-                "populacao": 545710,
-                "alfabetizacao": 47.88,
-                "mulheres_perc": 50.94
+                "populacao": 511054,
+                "alfabetizacao": 48.04,
+                "mulheres_perc": 50.96
             },
             {
                 "nome": "Cuanza Norte",
-                "populacao": 414738,
-                "alfabetizacao": 57.98,
-                "mulheres_perc": 50.95
+                "populacao": 415798,
+                "alfabetizacao": 57.82,
+                "mulheres_perc": 50.92
             },
             {
                 "nome": "Cuanza Sul",
-                "populacao": 1739237,
-                "alfabetizacao": 58.04,
-                "mulheres_perc": 51.01
+                "populacao": 1828334,
+                "alfabetizacao": 57.96,
+                "mulheres_perc": 50.97
             },
             {
                 "nome": "Cunene",
-                "populacao": 934986,
-                "alfabetizacao": 50.02,
-                "mulheres_perc": 50.93
+                "populacao": 942684,
+                "alfabetizacao": 49.96,
+                "mulheres_perc": 50.98
             },
             {
                 "nome": "Huambo",
-                "populacao": 1887628,
-                "alfabetizacao": 61.88,
-                "mulheres_perc": 50.95
+                "populacao": 1918582,
+                "alfabetizacao": 62.02,
+                "mulheres_perc": 50.99
             },
             {
                 "nome": "Huíla",
-                "populacao": 2328003,
-                "alfabetizacao": 59.99,
+                "populacao": 2409698,
+                "alfabetizacao": 59.96,
                 "mulheres_perc": 50.99
             },
             {
                 "nome": "Luanda",
-                "populacao": 6978763,
-                "alfabetizacao": 80.2,
-                "mulheres_perc": 51.0
-            },
-            {
-                "nome": "Lunda Norte",
-                "populacao": 851436,
-                "alfabetizacao": 50.0,
+                "populacao": 7004492,
+                "alfabetizacao": 79.88,
                 "mulheres_perc": 50.97
             },
             {
+                "nome": "Lunda Norte",
+                "populacao": 790408,
+                "alfabetizacao": 49.97,
+                "mulheres_perc": 50.92
+            },
+            {
                 "nome": "Lunda Sul",
-                "populacao": 509412,
-                "alfabetizacao": 54.9,
-                "mulheres_perc": 50.99
+                "populacao": 529499,
+                "alfabetizacao": 55.04,
+                "mulheres_perc": 50.93
             },
             {
                 "nome": "Malanje",
-                "populacao": 996000,
-                "alfabetizacao": 55.99,
-                "mulheres_perc": 51.0
+                "populacao": 1034661,
+                "alfabetizacao": 56.05,
+                "mulheres_perc": 50.95
             },
             {
                 "nome": "Moxico",
-                "populacao": 747882,
-                "alfabetizacao": 51.97,
-                "mulheres_perc": 50.98
+                "populacao": 711162,
+                "alfabetizacao": 52.04,
+                "mulheres_perc": 50.96
             },
             {
                 "nome": "Namibe",
-                "populacao": 459871,
-                "alfabetizacao": 67.83,
-                "mulheres_perc": 50.93
+                "populacao": 482060,
+                "alfabetizacao": 68.09,
+                "mulheres_perc": 50.96
             },
             {
                 "nome": "Uíge",
-                "populacao": 1367024,
-                "alfabetizacao": 51.9,
-                "mulheres_perc": 50.99
+                "populacao": 1352065,
+                "alfabetizacao": 52.01,
+                "mulheres_perc": 51.0
             },
             {
                 "nome": "Zaire",
-                "populacao": 604061,
-                "alfabetizacao": 69.83,
-                "mulheres_perc": 50.93
+                "populacao": 560445,
+                "alfabetizacao": 69.99,
+                "mulheres_perc": 50.97
             }
         ]
     },
     "census_2024": {
         "nacional": {
-            "populacao": 34831003,
-            "alfabetizacao": 71.22,
+            "populacao": 34764298,
+            "alfabetizacao": 71.08,
             "homens_perc": 49.0,
             "mulheres_perc": 51.0
         },
         "provincias": [
             {
                 "nome": "Bengo",
-                "populacao": 468802,
-                "alfabetizacao": 66.88,
-                "mulheres_perc": 50.92
+                "populacao": 485113,
+                "alfabetizacao": 66.98,
+                "mulheres_perc": 50.93
             },
             {
                 "nome": "Benguela",
-                "populacao": 2674521,
-                "alfabetizacao": 71.83,
-                "mulheres_perc": 51.0
+                "populacao": 2596461,
+                "alfabetizacao": 72.01,
+                "mulheres_perc": 50.99
             },
             {
                 "nome": "Bié",
-                "populacao": 2212215,
-                "alfabetizacao": 62.07,
-                "mulheres_perc": 50.97
+                "populacao": 2275831,
+                "alfabetizacao": 61.94,
+                "mulheres_perc": 50.99
             },
             {
                 "nome": "Cabinda",
-                "populacao": 911885,
-                "alfabetizacao": 81.92,
-                "mulheres_perc": 50.97
+                "populacao": 856308,
+                "alfabetizacao": 82.05,
+                "mulheres_perc": 50.96
             },
             {
                 "nome": "Cuando Cubango",
-                "populacao": 690018,
-                "alfabetizacao": 54.85,
+                "populacao": 687830,
+                "alfabetizacao": 54.92,
                 "mulheres_perc": 50.95
             },
             {
                 "nome": "Cuanza Norte",
-                "populacao": 644453,
-                "alfabetizacao": 65.87,
-                "mulheres_perc": 50.98
-            },
-            {
-                "nome": "Cuanza Sul",
-                "populacao": 2487046,
-                "alfabetizacao": 64.99,
-                "mulheres_perc": 50.98
-            },
-            {
-                "nome": "Cunene",
-                "populacao": 1296552,
-                "alfabetizacao": 56.98,
-                "mulheres_perc": 50.94
-            },
-            {
-                "nome": "Huambo",
-                "populacao": 2456211,
-                "alfabetizacao": 70.01,
-                "mulheres_perc": 50.99
-            },
-            {
-                "nome": "Huíla",
-                "populacao": 3250289,
-                "alfabetizacao": 67.99,
-                "mulheres_perc": 50.96
-            },
-            {
-                "nome": "Luanda",
-                "populacao": 9844587,
-                "alfabetizacao": 85.0,
+                "populacao": 642831,
+                "alfabetizacao": 65.95,
                 "mulheres_perc": 50.97
             },
             {
-                "nome": "Lunda Norte",
-                "populacao": 1190183,
-                "alfabetizacao": 57.97,
-                "mulheres_perc": 51.0
-            },
-            {
-                "nome": "Lunda Sul",
-                "populacao": 716738,
-                "alfabetizacao": 62.92,
+                "nome": "Cuanza Sul",
+                "populacao": 2266957,
+                "alfabetizacao": 65.02,
                 "mulheres_perc": 50.96
             },
             {
-                "nome": "Malanje",
-                "populacao": 1333245,
-                "alfabetizacao": 64.04,
+                "nome": "Cunene",
+                "populacao": 1325032,
+                "alfabetizacao": 56.93,
                 "mulheres_perc": 50.98
             },
             {
-                "nome": "Moxico",
-                "populacao": 1120747,
-                "alfabetizacao": 58.98,
+                "nome": "Huambo",
+                "populacao": 2542714,
+                "alfabetizacao": 69.8,
+                "mulheres_perc": 51.0
+            },
+            {
+                "nome": "Huíla",
+                "populacao": 3528454,
+                "alfabetizacao": 68.02,
+                "mulheres_perc": 51.0
+            },
+            {
+                "nome": "Luanda",
+                "populacao": 9684384,
+                "alfabetizacao": 85.0,
+                "mulheres_perc": 50.98
+            },
+            {
+                "nome": "Lunda Norte",
+                "populacao": 1293361,
+                "alfabetizacao": 57.93,
+                "mulheres_perc": 50.97
+            },
+            {
+                "nome": "Lunda Sul",
+                "populacao": 733764,
+                "alfabetizacao": 62.93,
+                "mulheres_perc": 50.95
+            },
+            {
+                "nome": "Malanje",
+                "populacao": 1405878,
+                "alfabetizacao": 64.04,
                 "mulheres_perc": 50.94
             },
             {
+                "nome": "Moxico",
+                "populacao": 1111515,
+                "alfabetizacao": 59.02,
+                "mulheres_perc": 50.97
+            },
+            {
                 "nome": "Namibe",
-                "populacao": 672356,
-                "alfabetizacao": 74.03,
-                "mulheres_perc": 50.9
+                "populacao": 622662,
+                "alfabetizacao": 73.89,
+                "mulheres_perc": 50.99
             },
             {
                 "nome": "Uíge",
-                "populacao": 2008332,
-                "alfabetizacao": 59.98,
-                "mulheres_perc": 51.02
+                "populacao": 1920758,
+                "alfabetizacao": 59.95,
+                "mulheres_perc": 50.96
             },
             {
                 "nome": "Zaire",
-                "populacao": 852823,
-                "alfabetizacao": 74.93,
-                "mulheres_perc": 50.93
+                "populacao": 784445,
+                "alfabetizacao": 75.11,
+                "mulheres_perc": 50.92
             }
         ]
     }

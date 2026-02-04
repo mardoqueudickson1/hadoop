@@ -4,7 +4,6 @@ import random
 import sys
 import os
 
-# Dados Reais Censo 2014 e 2024 (Aproximados por Província)
 CENSUS_HISTORY = {
     2014: {
         'total_pop': 25789024,
@@ -71,14 +70,11 @@ def generate_census_data(num_records, year):
             prov = random.choice(provincias)
             data = year_data['provincias'][prov]
             
-            # Dividir a população da província em "blocos"
             bloco_pop = int(data['pop'] / (num_records / len(provincias)) * random.uniform(0.8, 1.2))
             
-            # Gênero
             mulheres = int(bloco_pop * random.uniform(0.50, 0.52))
             homens = bloco_pop - mulheres
             
-            # Alfabetização
             alfabetizados = int(bloco_pop * data['alfab'] * random.uniform(0.95, 1.05))
             alfabetizados = min(alfabetizados, bloco_pop)
             

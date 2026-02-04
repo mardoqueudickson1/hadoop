@@ -177,6 +177,6 @@ function animateValue(id, endValue) {
 function showError() {
     const div = document.createElement('div');
     div.style = "position: fixed; top: 20px; right: 20px; background: #e31b23; color: white; padding: 1rem; border-radius: 8px; z-index: 1000;";
-    div.textContent = "Aviso: Dados não encontrados. Execute o script run_cne.sh.";
+    div.textContent = "Aviso: Dados não encontrados.";
     document.body.appendChild(div);
 }

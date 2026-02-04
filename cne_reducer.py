@@ -3,11 +3,11 @@ import sys
 
 def reducer():
     stats = {
-        "REGISTADOS": {},   # {provincia: total}
-        "DEPOSITADOS": {},  # {provincia: total}
-        "BRANCOS": {},      # {provincia: total}
-        "NULOS": {},        # {provincia: total}
-        "VOTOS": {}         # {provincia: {partido: total}}
+        "REGISTADOS": {},  
+        "DEPOSITADOS": {},  
+        "BRANCOS": {},      
+        "NULOS": {},       
+        "VOTOS": {}         
     }
 
     for line in sys.stdin:
@@ -29,7 +29,6 @@ def reducer():
                 stats["VOTOS"][provincia] = {}
             stats["VOTOS"][provincia][partido] = stats["VOTOS"][provincia].get(partido, 0) + value
 
-    # ===== RELATÓRIO NACIONAL ELEITORAL (CNE) =====
     print("="*80)
     print("             COMISSÃO NACIONAL ELEITORAL - RELATÓRIO DE APURAÇÃO")
     print("="*80)
@@ -37,7 +36,6 @@ def reducer():
     total_nacional_registados = sum(stats["REGISTADOS"].values())
     total_nacional_depositados = sum(stats["DEPOSITADOS"].values())
     
-    # 1. Resumo por Província
     print(f"\n{'PROVÍNCIA':<20} | {'VENCEDOR':<12} | {'VOTOS':<10} | {'ABSTENÇÃO':<10}")
     print("-" * 60)
     
@@ -46,7 +44,6 @@ def reducer():
         depositados = stats["DEPOSITADOS"][prov]
         abstencao = ((registados - depositados) / registados * 100) if registados > 0 else 0
         
-        # Determinar vencedor na província
         votos_prov = stats["VOTOS"].get(prov, {})
         if votos_prov:
             vencedor = max(votos_prov, key=votos_prov.get)
@@ -57,7 +54,6 @@ def reducer():
             
         print(f"{prov:<20} | {vencedor:<12} | {votos_vencedor:<10,} | {abstencao:6.2f}%")
 
-    # 2. Consolidação Nacional
     print("\n" + "="*80)
     print("                          CONSOLIDAÇÃO NACIONAL")
     print("="*80)

@@ -4,40 +4,40 @@
 	
 PROVÍNCIA            | VENCEDOR     | VOTOS      | ABSTENÇÃO 	
 ------------------------------------------------------------	
-Bengo                | MPLA         | 178,735    |  55.12%	
-Benguela             | MPLA         | 178,218    |  55.15%	
-Bié                  | MPLA         | 176,180    |  55.19%	
-Cabinda              | UNITA        | 235,675    |  55.07%	
-Cuando Cubango       | MPLA         | 172,477    |  55.22%	
-Cuanza Norte         | MPLA         | 173,915    |  55.21%	
-Cuanza Sul           | MPLA         | 179,559    |  55.22%	
-Cunene               | MPLA         | 172,684    |  55.23%	
-Huambo               | MPLA         | 170,943    |  55.29%	
-Huíla                | MPLA         | 185,220    |  55.23%	
-Luanda               | UNITA        | 214,073    |  55.12%	
-Lunda Norte          | MPLA         | 181,082    |  55.08%	
-Lunda Sul            | MPLA         | 182,998    |  55.23%	
-Malanje              | MPLA         | 178,267    |  55.28%	
-Moxico               | MPLA         | 171,603    |  55.11%	
-Namibe               | MPLA         | 175,851    |  55.25%	
-Uíge                 | MPLA         | 174,470    |  55.19%	
-Zaire                | UNITA        | 177,690    |  55.24%	
+Bengo                | MPLA         | 179,530    |  55.14%	
+Benguela             | MPLA         | 176,940    |  55.22%	
+Bié                  | MPLA         | 176,189    |  55.21%	
+Cabinda              | UNITA        | 235,626    |  55.06%	
+Cuando Cubango       | MPLA         | 174,045    |  55.11%	
+Cuanza Norte         | MPLA         | 182,504    |  55.36%	
+Cuanza Sul           | MPLA         | 181,638    |  55.01%	
+Cunene               | MPLA         | 174,356    |  55.24%	
+Huambo               | MPLA         | 176,006    |  55.21%	
+Huíla                | MPLA         | 178,360    |  55.11%	
+Luanda               | UNITA        | 219,378    |  55.29%	
+Lunda Norte          | MPLA         | 179,719    |  55.20%	
+Lunda Sul            | MPLA         | 172,408    |  55.13%	
+Malanje              | MPLA         | 177,484    |  55.20%	
+Moxico               | MPLA         | 175,947    |  55.17%	
+Namibe               | MPLA         | 175,777    |  55.15%	
+Uíge                 | MPLA         | 176,409    |  55.26%	
+Zaire                | UNITA        | 174,983    |  55.22%	
 	
 ================================================================================	
                           CONSOLIDAÇÃO NACIONAL	
 ================================================================================	
 	
-TOTAL DE ELEITORES REGISTADOS: 14,278,318	
-TOTAL DE VOTOS DEPOSITADOS:    6,398,110	
-TAXA DE ABSTENÇÃO NACIONAL:    55.19%	
+TOTAL DE ELEITORES REGISTADOS: 14,302,456	
+TOTAL DE VOTOS DEPOSITADOS:    6,409,865	
+TAXA DE ABSTENÇÃO NACIONAL:    55.18%	
 	
 RANKING NACIONAL DE PARTIDOS:	
-  - MPLA        :    2,977,973 votos ( 46.54%)	
-  - UNITA       :    2,904,775 votos ( 45.40%)	
-  - CASA_CE     :      130,407 votos (  2.04%)	
-  - FNLA        :       69,364 votos (  1.08%)	
-  - PRS         :       66,569 votos (  1.04%)	
-  - PHA         :       57,245 votos (  0.89%)	
+  - MPLA        :    2,984,171 votos ( 46.56%)	
+  - UNITA       :    2,909,701 votos ( 45.39%)	
+  - CASA_CE     :      130,420 votos (  2.03%)	
+  - FNLA        :       69,283 votos (  1.08%)	
+  - PRS         :       66,625 votos (  1.04%)	
+  - PHA         :       57,559 votos (  0.90%)	
 	
 ================================================================================	
              APURAÇÃO CONCLUÍDA - SISTEMA DE MONITORIZAÇÃO CNE	

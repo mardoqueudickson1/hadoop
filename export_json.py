@@ -6,7 +6,6 @@ def parse_report(file_path):
     with open(file_path, 'r') as f:
         content = f.read()
 
-    # Detectar se é relatório de Eleições ou Senso
     if "CENSO GERAL DA POPULAÇÃO" in content:
         return parse_census(content)
     else:
@@ -15,7 +14,6 @@ def parse_report(file_path):
 def parse_census(content):
     data = {"nacional": {}, "provincias": []}
     
-    # Nacional
     pop_match = re.search(r"POPULAÇÃO TOTAL:\s+([\d,]+)", content)
     alf_match = re.search(r"TAXA ALFABETIZAÇÃO:\s+([\d.]+)%", content)
     gen_match = re.search(r"Homens:\s+([\d.]+)%\s+\|\s+Mulheres:\s+([\d.]+)%", content)
@@ -26,7 +24,6 @@ def parse_census(content):
         data["nacional"]["homens_perc"] = float(gen_match.group(1))
         data["nacional"]["mulheres_perc"] = float(gen_match.group(2))
 
-    # Províncias
     prov_match = re.search(r"PROVÍNCIA.*?MULHERES \(%\).*?\n-+\s*\n(.*?)\n\s*=", content, re.DOTALL)
     if prov_match:
         lines = prov_match.group(1).strip().split('\n')
@@ -48,7 +45,6 @@ def parse_election(content):
         "ranking": []
     }
 
-    # Parse Nacional
     reg_match = re.search(r"TOTAL DE ELEITORES REGISTADOS:\s+([\d,]+)", content)
     dep_match = re.search(r"TOTAL DE VOTOS DEPOSITADOS:\s+([\d,]+)", content)
     abs_match = re.search(r"TAXA DE ABSTENÇÃO NACIONAL:\s+([\d.]+)%", content)
@@ -57,8 +53,6 @@ def parse_election(content):
     if dep_match: data["nacional"]["votos"] = int(dep_match.group(1).replace(',', ''))
     if abs_match: data["nacional"]["abstencao"] = float(abs_match.group(1))
 
-    # Parse Províncias
-    # Busca a seção entre o cabeçalho e a próxima linha de separação ou fim de bloco
     prov_match = re.search(r"PROVÍNCIA.*?\| ABSTENÇÃO.*?\n-+\s*\n(.*?)\n\s*=", content, re.DOTALL)
     if prov_match:
         lines = prov_match.group(1).strip().split('\n')
@@ -80,7 +74,6 @@ def parse_election(content):
     if ranking_match:
         lines = ranking_match.group(1).strip().split('\n')
         for line in lines:
-            # Regex mais flexível para capturar nomes com hífens ou underscores
             match = re.search(r"-\s+([\w\d_-]+)\s*:\s*([\d,]+)\s*votos\s*\(\s*([\d.]+)%\s*\)", line)
             if match:
                 data["ranking"].append({
@@ -92,7 +85,6 @@ def parse_election(content):
     return data
 
 if __name__ == "__main__":
-    # Suporta múltiplos arquivos: python export_json.py report_2012.txt report_2017.txt ...
     files = sys.argv[1:] if len(sys.argv) > 1 else ['report.txt']
     output_file = 'data.json'
     
@@ -100,7 +92,6 @@ if __name__ == "__main__":
     
     for file_path in files:
         try:
-            # Extrair ano ou tipo do nome do arquivo
             year_match = re.search(r"(\d{4})", file_path)
             year = year_match.group(1) if year_match else "2024"
             
